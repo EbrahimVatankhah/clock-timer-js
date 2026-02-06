@@ -1,0 +1,339 @@
+ * {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .timer-font {
+            font-family: 'Orbitron', monospace;
+        }
+
+        /* Light Theme */
+        .light-theme {
+            background: linear-gradient(135deg, #e0f2fe 0%, #f8fafc 50%, #dbeafe 100%);
+        }
+
+        .light-theme .glass-effect {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(59, 130, 246, 0.2);
+            box-shadow: 0 8px 32px rgba(59, 130, 246, 0.1);
+        }
+
+        .light-theme .timer-digit {
+            background: linear-gradient(145deg, #ffffff, #f1f5f9);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1),
+                        inset 0 1px 0 rgba(255, 255, 255, 1);
+            border: 2px solid rgba(59, 130, 246, 0.1);
+        }
+
+        .light-theme .timer-digit-text {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .light-theme .input-field {
+            background: rgba(255, 255, 255, 0.8);
+            border: 2px solid rgba(59, 130, 246, 0.3);
+            color: #1e293b;
+        }
+
+        .light-theme .input-field::placeholder {
+            color: rgba(30, 41, 59, 0.5);
+        }
+
+        .light-theme .text-primary {
+            color: #1e293b !important;
+        }
+
+        .light-theme .text-secondary {
+            color: #64748b !important;
+        }
+
+        .light-theme .theme-toggle {
+            background: rgba(59, 130, 246, 0.2);
+        }
+
+        .light-theme .theme-toggle-circle {
+            background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+        }
+
+        /* Dark Theme */
+        .dark-theme {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+
+        .dark-theme .glass-effect {
+            background: rgba(30, 30, 46, 0.7);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(138, 92, 246, 0.3);
+        }
+
+        .dark-theme .timer-digit {
+            background: linear-gradient(145deg, #2d2d44, #1f1f2e);
+            box-shadow: 0 10px 40px rgba(138, 92, 246, 0.4),
+                        inset 0 1px 0 rgba(138, 92, 246, 0.2);
+        }
+
+        .dark-theme .timer-digit-text {
+            background: linear-gradient(135deg, #a78bfa 0%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .dark-theme .input-field {
+            background: rgba(45, 45, 68, 0.6);
+            border: 1px solid rgba(138, 92, 246, 0.3);
+            color: #e0e0ff;
+        }
+
+        .dark-theme .input-field::placeholder {
+            color: rgba(224, 224, 255, 0.4);
+        }
+
+        .dark-theme .text-primary {
+            color: #e0e0ff !important;
+        }
+
+        .dark-theme .text-secondary {
+            color: #b8b8d4 !important;
+        }
+
+        /* Common Styles */
+        .pulse-animation {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.6;
+            }
+        }
+
+        .btn-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-hover:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn-hover:active {
+            transform: translateY(-1px);
+        }
+
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+
+        .alarm-ring {
+            animation: ring 0.5s ease-in-out infinite;
+        }
+
+        @keyframes ring {
+            0%, 100% { transform: rotate(-15deg); }
+            50% { transform: rotate(15deg); }
+        }
+
+        .theme-toggle {
+            position: relative;
+            width: 60px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .theme-toggle-circle {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 24px;
+            height: 24px;
+            background: white;
+            border-radius: 50%;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .dark-theme .theme-toggle {
+            background: rgba(138, 92, 246, 0.3);
+        }
+
+        .dark-theme .theme-toggle-circle {
+            left: 33px;
+            background: linear-gradient(135deg, #a78bfa 0%, #c084fc 100%);
+        }
+
+        .glow {
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(167, 139, 250, 0.5);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(167, 139, 250, 0.8);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .timer-digit {
+                padding: 1.5rem !important;
+            }
+            
+            #days, #hours, #minutes, #seconds {
+                font-size: 3rem !important;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            .glass-effect {
+                padding: 1.5rem !important;
+            }
+
+            h1 {
+                font-size: 2rem !important;
+            }
+
+            #currentTime {
+                font-size: 3rem !important;
+            }
+
+            #currentDate {
+                font-size: 1rem !important;
+            }
+
+            .timer-digit {
+                padding: 1rem !important;
+            }
+
+            #days, #hours, #minutes, #seconds {
+                font-size: 2.5rem !important;
+            }
+
+            .input-field {
+                padding: 0.75rem !important;
+                font-size: 1.25rem !important;
+            }
+
+            button {
+                padding: 1rem !important;
+                font-size: 1rem !important;
+            }
+
+            .text-5xl {
+                font-size: 2.5rem !important;
+            }
+
+            .text-8xl {
+                font-size: 4rem !important;
+            }
+        }
+
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 1.5rem !important;
+            }
+
+            #currentTime {
+                font-size: 2.5rem !important;
+            }
+
+            .glass-effect {
+                padding: 1rem !important;
+                border-radius: 1.5rem !important;
+            }
+
+            .timer-digit {
+                padding: 0.75rem !important;
+                border-radius: 1rem !important;
+            }
+
+            #days, #hours, #minutes, #seconds {
+                font-size: 2rem !important;
+            }
+
+            .grid-cols-4 {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.75rem !important;
+            }
+
+            .grid-cols-3 {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            .grid-cols-2 {
+                grid-template-columns: repeat(1, 1fr);
+            }
+
+            .input-field {
+                padding: 0.75rem !important;
+                font-size: 1.125rem !important;
+            }
+
+            button {
+                padding: 0.875rem !important;
+                font-size: 0.875rem !important;
+            }
+
+            .text-5xl {
+                font-size: 2rem !important;
+            }
+
+            .text-8xl {
+                font-size: 3rem !important;
+            }
+
+            .text-lg, .text-xl {
+                font-size: 0.875rem !important;
+            }
+        }
+
+        @media (max-width: 380px) {
+            #days, #hours, #minutes, #seconds {
+                font-size: 1.5rem !important;
+            }
+
+            .timer-digit {
+                padding: 0.5rem !important;
+            }
+
+            h1 {
+                font-size: 1.25rem !important;
+            }
+
+            #currentTime {
+                font-size: 2rem !important;
+            }
+        }
